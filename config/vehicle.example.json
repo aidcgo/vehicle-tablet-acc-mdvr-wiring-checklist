@@ -1,0 +1,26 @@
+{
+  "model": "RT-V12R",
+  "nominal_vehicle_supply_v": null,
+  "input_catalogue_range_v": [
+    6,
+    36
+  ],
+  "harness_part_number": null,
+  "pinout_verified": false,
+  "acc_signal_definition": null,
+  "shutdown": {
+    "supported_by_firmware": null,
+    "api": null,
+    "required_delay_seconds": null,
+    "verified": false
+  },
+  "video": {
+    "optional_ahd_fitted": false,
+    "camera_model": null,
+    "camera_format": null,
+    "mdvr_model": null,
+    "mdvr_output_or_api": null,
+    "validated": false
+  },
+  "sample_accepted": false
+}

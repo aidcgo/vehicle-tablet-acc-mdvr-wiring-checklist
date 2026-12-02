@@ -1,0 +1,15 @@
+{
+  "name": "vehicle-tablet-acc-mdvr-wiring-checklist",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Vehicle tablet: ACC power and video integration; generic public example, not a vendor SDK",
+  "scripts": {
+    "test": "node --test",
+    "demo": "node examples/demo.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}
