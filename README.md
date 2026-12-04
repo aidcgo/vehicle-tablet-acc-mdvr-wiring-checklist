@@ -33,6 +33,20 @@ must be demonstrated on the quoted sample by the responsible installer.
 
 The linked bus/MDVR solution page was verified publicly accessible on 2026-12-03.
 
+## RT-V82T tablet and VH82 dock
+
+[![RT-V82T tablet body, side interfaces and rear pogo contact area](assets/rt-v82t-handheld-io.webp)](assets/rt-v82t-handheld-io.svg)
+
+The tablet drawing identifies the side charging port and the rear pogo contact area. Use the dock drawing below when checking the vehicle-side power and camera harness.
+
+[![VH82 dock, vehicle power input and optional expansion interfaces](assets/vh82-dock-io.webp)](assets/vh82-dock-io.svg)
+
+On the VH82 dock, identify the Phoenix vehicle input and ACC connection before checking the selected expansion harness. The dock can expose one 720p or 1080p AHD input. Check the ordered harness against the sample.
+
+[RT-V82T and VH82 product drawings](https://www.aidcgo.com/products/rt-v82t-8-inch-android-vehicle-mounted-tablet/#engineering-drawings-title) · [Vehicle-mounted terminal selection guide](https://www.aidcgo.com/products/vehicle-mounted-tablets/)
+
+These engineering reference drawings were reconstructed from public product specifications. For machining dimensions and pin assignments, obtain the project-specific drawings.
+
 ## Public engineering references
 
 - [Scenario and acceptance scope](https://www.aidcgo.com/solutions/bus-driver-console-mdvr-vehicle-tablet/?utm_source=github&utm_medium=referral)

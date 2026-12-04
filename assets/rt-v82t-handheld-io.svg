@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 900" width="1280" height="900" role="img" aria-labelledby="title description"><title id="title">AIDC GO RT-V82T — Handheld vehicle tablet</title><desc id="description">NOMINAL ENCLOSURE · 237.6 × 148.93 × 23.13 mm. External features reconstructed for engineering review.</desc>
+    <defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#e5ebf0" stroke-width="0.8"/></pattern>
+    <pattern id="contact" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M-1 1l2 -2 M0 5l5 -5 M4 6l2 -2" stroke="#6185ae" stroke-width="1"/></pattern></defs>
+    <rect width="1280" height="900" fill="white"/><g font-family="Arial, Helvetica, sans-serif">
+<text x="44" y="40" font-size="20" font-weight="700" fill="#1858b7" text-anchor="start" letter-spacing="1">AIDC GO</text>
+<text x="44" y="92" font-size="48" font-weight="700" fill="#1c2b39" text-anchor="start">RT-V82T</text>
+<text x="268" y="89" font-size="23" font-weight="500" fill="#1c2b39" text-anchor="start">Handheld vehicle tablet</text>
+<text x="1236" y="43" font-size="14" font-weight="700" fill="#536675" text-anchor="end" letter-spacing=".55">NOMINAL ENCLOSURE</text>
+<text x="1236" y="78" font-size="25" font-weight="650" fill="#1c2b39" text-anchor="end">237.6 × 148.93 × 23.13 mm</text>
+<path d="M44 112H1236" fill="none" stroke="#1c2b39" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="44" y="137" width="578" height="398" rx="3" fill="url(#grid)" stroke="#d3dee6" stroke-width="1" />
+<rect x="638" y="137" width="598" height="398" rx="3" fill="url(#grid)" stroke="#d3dee6" stroke-width="1" />
+<rect x="44" y="551" width="578" height="273" rx="3" fill="url(#grid)" stroke="#d3dee6" stroke-width="1" />
+<rect x="638" y="551" width="598" height="273" rx="3" fill="url(#grid)" stroke="#d3dee6" stroke-width="1" />
+<text x="66" y="170" font-size="15" font-weight="700" fill="#536675" text-anchor="start" letter-spacing=".8">Front face</text>
+<text x="660" y="170" font-size="15" font-weight="700" fill="#536675" text-anchor="start" letter-spacing=".8">Rear face</text>
+<text x="66" y="583" font-size="15" font-weight="700" fill="#536675" text-anchor="start" letter-spacing=".8">Port-side edge</text>
+<text x="660" y="583" font-size="15" font-weight="700" fill="#536675" text-anchor="start" letter-spacing=".8">Top edge</text>
+<path d="M137 230 V215 M133.6 213 l6.8 -8" fill="none" stroke="#536675" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M569 230 V215 M565.6 213 l6.8 -8" fill="none" stroke="#536675" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M137 209 H569" fill="none" stroke="#536675" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="353.0" y="201" font-size="16" font-weight="600" fill="#1c2b39" text-anchor="middle">237.6 mm</text>
+<path d="M132 234 H93 M95 238 l6 -8" fill="none" stroke="#536675" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M132 504.77 H93 M95 508.77 l6 -8" fill="none" stroke="#536675" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M98 234 V504.77" fill="none" stroke="#536675" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="89" y="369.385" font-size="16" font-weight="600" fill="#1c2b39" text-anchor="middle" transform="rotate(-90 89 369.385)">148.93 mm</text>
+<g transform="translate(137 234) scale(1)">
+<path d="M2 23 Q1 10 12 5 L25 0 H42 L53 5 H379 L390 0 H407 L420 5 Q432 10 430 23 L426 42 V229 L431 248 Q431 261 419 266 L406 270.77 H391 L378 266 H54 L42 270.77 H25 L12 267 Q0 261 1 248 L6 229 V43Z" fill="#eef2f5" stroke="#1c2b39" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8 36 Q6 17 23 12 Q38 15 48 6 M384 6 Q394 15 407 12 Q425 16 424 36 M8 236 Q6 252 23 260 Q37 256 49 265 M384 265 Q396 256 409 260 Q425 253 424 236" fill="none" stroke="#536675" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="19" y="20" width="363" height="229" rx="9" fill="#e4eaef" stroke="#425361" stroke-width="1.7" />
+<rect x="41" y="36" width="319" height="199" rx="2" fill="#f6f9fb" stroke="#1c2b39" stroke-width="1.9" />
+<rect x="389" y="26" width="14" height="31" rx="6" fill="#d4dce3" stroke="#425361" stroke-width="1.4" />
+<circle cx="396" cy="33" r="3" fill="white" stroke="#425361" stroke-width="1.1"/>
+<circle cx="398" cy="83" r="7" fill="#eef2f5" stroke="#425361" stroke-width="1.4"/>
+<circle cx="398" cy="119" r="7" fill="#eef2f5" stroke="#425361" stroke-width="1.4"/>
+<circle cx="398" cy="155" r="7" fill="#eef2f5" stroke="#425361" stroke-width="1.4"/>
+<circle cx="398" cy="191" r="7" fill="#eef2f5" stroke="#425361" stroke-width="1.4"/>
+</g>
+<g transform="translate(723 224) scale(1)">
+<path d="M2 23 Q1 10 12 5 L25 0 H42 L53 5 H379 L390 0 H407 L420 5 Q432 10 430 23 L426 42 V229 L431 248 Q431 261 419 266 L406 270.77 H391 L378 266 H54 L42 270.77 H25 L12 267 Q0 261 1 248 L6 229 V43Z" fill="#eef2f5" stroke="#1c2b39" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8 36 Q6 17 23 12 Q38 15 48 6 M384 6 Q394 15 407 12 Q425 16 424 36 M8 236 Q6 252 23 260 Q37 256 49 265 M384 265 Q396 256 409 260 Q425 253 424 236" fill="none" stroke="#536675" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="46" y="29" width="69" height="22" rx="11" fill="#dfe6ec" stroke="#425361" stroke-width="1.4" />
+<circle cx="59" cy="40" r="5.4" fill="white" stroke="#1c2b39" stroke-width="1.8"/>
+<circle cx="80" cy="40" r="3.5" fill="white" stroke="#425361" stroke-width="1.3"/>
+<path d="M211 31 Q219 29 232 37 L295 76 Q306 83 306 98 V174 Q305 187 293 195 L229 235 Q217 242 203 235 L136 197 Q124 191 124 176" fill="none" stroke="#9cabb5" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="194" y="62" width="45" height="26" rx="6" fill="#e0e7ec" stroke="#425361" stroke-width="1.2" />
+<rect x="180" y="178" width="72" height="13" rx="6" fill="url(#contact)" stroke="#425361" stroke-width="1.6" />
+</g>
+<path d="M782 264 L803 209 H834" fill="none" stroke="#1858b7" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="782" cy="264" r="2.8" fill="#1858b7" stroke="white" stroke-width="0.8"/>
+<text x="842" y="214" font-size="17" font-weight="600" fill="#1c2b39" text-anchor="start">Rear camera</text>
+<path d="M939 409 V504 L950 516 H964" fill="none" stroke="#1858b7" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="939" cy="409" r="2.8" fill="#1858b7" stroke="white" stroke-width="0.8"/>
+<text x="972" y="521" font-size="16" font-weight="600" fill="#1c2b39" text-anchor="start">Pogo contact area</text>
+<g transform="translate(191 611) scale(1)">
+<path d="M4 0H24L29 6V28L26 35V141L29 148V168L25 180H4L0 173V148L3 141V35L0 29V8Z" fill="#eef2f5" stroke="#1c2b39" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M3 12H26 M3 20H26 M3 159H26 M3 167H26" fill="none" stroke="#536675" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="6" y="55" width="17" height="47" rx="3" fill="white" stroke="#425361" stroke-width="1.2" />
+<rect x="6" y="103" width="17" height="41" rx="3" fill="white" stroke="#425361" stroke-width="1.2" />
+<path d="M12 64V93 M11 126v10h7v-10z" fill="none" stroke="#536675" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="12" y="110" width="6" height="14" rx="3" fill="white" stroke="#425361" stroke-width="1" />
+</g>
+<path d="M207 687 L245 652 H271" fill="none" stroke="#1858b7" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="207" cy="687" r="2.8" fill="#1858b7" stroke="white" stroke-width="0.8"/>
+<text x="278" y="657" font-size="17" font-weight="600" fill="#1c2b39" text-anchor="start">nano-SIM and microSD slot area</text>
+<path d="M207 727 L245 710 H271" fill="none" stroke="#1858b7" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="207" cy="727" r="2.8" fill="#1858b7" stroke="white" stroke-width="0.8"/>
+<text x="278" y="715" font-size="17" font-weight="600" fill="#1c2b39" text-anchor="start">USB Type-C · 18 W charging</text>
+<path d="M207 743 L245 763 H271" fill="none" stroke="#1858b7" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="207" cy="743" r="2.8" fill="#1858b7" stroke="white" stroke-width="0.8"/>
+<text x="278" y="768" font-size="17" font-weight="600" fill="#1c2b39" text-anchor="start">USB 2.0 Type-A</text>
+<path d="M191 792 V791 M187.6 801 l6.8 -8" fill="none" stroke="#536675" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M220 792 V791 M216.6 801 l6.8 -8" fill="none" stroke="#536675" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M191 797 H220" fill="none" stroke="#536675" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="205.5" y="817" font-size="16" font-weight="600" fill="#1c2b39" text-anchor="middle">23.13 mm</text>
+<g transform="translate(703 678) scale(1)">
+<path d="M0 7L8 1H52L61 4H403L412 1H456L464 7V38.16969696969697L456 45.16969696969697H412L403 41.16969696969697H61L52 45.16969696969697H8L0 38.16969696969697Z" fill="#eef2f5" stroke="#1c2b39" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M11 5V40.16969696969697" fill="none" stroke="#536675" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M18 5V40.16969696969697" fill="none" stroke="#536675" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M446 5V40.16969696969697" fill="none" stroke="#536675" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M453 5V40.16969696969697" fill="none" stroke="#536675" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="82.128" cy="22.584848484848486" r="6" fill="white" stroke="#425361" stroke-width="1.3"/>
+<circle cx="109.03999999999999" cy="22.584848484848486" r="6" fill="white" stroke="#425361" stroke-width="1.3"/>
+<circle cx="136.416" cy="22.584848484848486" r="6" fill="white" stroke="#425361" stroke-width="1.3"/>
+<rect x="173.072" y="12.195818181818183" width="48.72" height="20.778060606060606" rx="4" fill="#dce9f8" stroke="#425361" stroke-width="1.5" />
+</g>
+<path d="M900.2 701 V636 H925" fill="none" stroke="#1858b7" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="900.2" cy="701" r="2.8" fill="#1858b7" stroke="white" stroke-width="0.8"/>
+<text x="933" y="641" font-size="18" font-weight="600" fill="#1c2b39" text-anchor="start">Optional scan engine</text>
+<path d="M812.04 701 V756 H786" fill="none" stroke="#1858b7" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="812.04" cy="701" r="2.8" fill="#1858b7" stroke="white" stroke-width="0.8"/>
+<text x="710" y="782" font-size="16" font-weight="500" fill="#1c2b39" text-anchor="start">Power and volume keys</text>
+<path d="M44 846 H1236" fill="none" stroke="#dbe4eb" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="44" y="877" font-size="16" font-weight="400" fill="#536675" text-anchor="start">Reconstructed engineering reference diagram from verified public specifications; not a machining drawing or certification proof</text>
+<text x="1236" y="877" font-size="15" font-weight="600" fill="#1858b7" text-anchor="end">aidcgo.com</text>
+</g></svg>
