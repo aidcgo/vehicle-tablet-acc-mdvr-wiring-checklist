@@ -47,6 +47,34 @@ On the VH82 dock, identify the Phoenix vehicle input and ACC connection before c
 
 These engineering reference drawings were reconstructed from public product specifications. For machining dimensions and pin assignments, obtain the project-specific drawings.
 
+## Four vehicle hosts and their M12 harnesses
+
+Match the model on the unit before selecting a harness. Each rear view identifies the host supply and the three expansion positions. Open a drawing to inspect the vector version.
+
+### RT-V10T
+
+[![RT-V10T rear housing with host power and three harness positions](assets/rt-v10t-rear-io.webp)](assets/rt-v10t-rear-io.svg)
+
+[RT-V10T published specifications](https://www.aidcgo.com/products/rt-v10t-10-1-inch-android-vehicle-mounted-tablet/)
+
+### RT-V80T
+
+[![RT-V80T rear housing with host power and three harness positions](assets/rt-v80t-rear-io.webp)](assets/rt-v80t-rear-io.svg)
+
+[RT-V80T published specifications](https://www.aidcgo.com/products/rt-v80t-8-inch-android-vehicle-mounted-tablet/)
+
+### RT-V10J
+
+[![RT-V10J rear housing with host power and three harness positions](assets/rt-v10j-rear-io.webp)](assets/rt-v10j-rear-io.svg)
+
+[RT-V10J published specifications](https://www.aidcgo.com/products/rt-v10j-10-1-inch-windows-vehicle-mounted-tablet/)
+
+### RT-V80J
+
+[![RT-V80J rear housing with host power and three harness positions](assets/rt-v80j-rear-io.webp)](assets/rt-v80j-rear-io.svg)
+
+[RT-V80J published specifications](https://www.aidcgo.com/products/rt-v80j-8-inch-windows-vehicle-mounted-tablet/)
+
 ## Public engineering references
 
 - [Scenario and acceptance scope](https://www.aidcgo.com/solutions/bus-driver-console-mdvr-vehicle-tablet/?utm_source=github&utm_medium=referral)
