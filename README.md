@@ -85,3 +85,7 @@ Match the model on the unit before selecting a harness. Each rear view identifie
 The project archive separates historical project records from engineering references. These examples are prospective acceptance procedures, not evidence that this repository was tested in a customer installation.
 
 Prepared with AI assistance from the linked public specifications and primary documentation. Hardware results must be entered by the responsible engineer; no field measurements are fabricated.
+
+## Record a driving-test session
+
+For a closed-course trial with a separate recorder, follow the [driving-test vehicle data recorder acceptance procedure](https://www.aidcgo.com/solutions/driving-test-vehicle-tablet-data-recorder/). Use synthetic events to check clock alignment, restart recovery and export on the ordered harness.
