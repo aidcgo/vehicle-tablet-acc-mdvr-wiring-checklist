@@ -89,3 +89,12 @@ Prepared with AI assistance from the linked public specifications and primary do
 ## Record a driving-test session
 
 For a closed-course trial with a separate recorder, follow the [driving-test vehicle data recorder acceptance procedure](https://www.aidcgo.com/solutions/driving-test-vehicle-tablet-data-recorder/). Use synthetic events to check clock alignment, restart recovery and export on the ordered harness.
+
+## Español (Latinoamérica)
+
+- [Montacargas de almacén: cuándo conviene llevarse la pantalla](https://www.aidcgo.com/es/resources/computadora-montacargas-base-fija-desmontable-turno/)
+- [Cómo ensayar un terminal de montacargas al salir de una cámara fría](https://www.aidcgo.com/es/resources/terminal-montacargas-camara-fria-reconexion-escaneo/)
+
+## Português (Brasil)
+
+- [Como liberar a primeira empilhadeira depois de testar a alimentação e a retomada da tarefa](https://www.aidcgo.com/pt-br/resources/terminal-veicular-empilhadeira-ignicao-retomada-tarefa/)
