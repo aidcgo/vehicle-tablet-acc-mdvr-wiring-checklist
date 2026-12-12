@@ -98,3 +98,10 @@ For a closed-course trial with a separate recorder, follow the [driving-test veh
 ## Português (Brasil)
 
 - [Como liberar a primeira empilhadeira depois de testar a alimentação e a retomada da tarefa](https://www.aidcgo.com/pt-br/resources/terminal-veicular-empilhadeira-ignicao-retomada-tarefa/)
+
+## Deutsch (DACH) · Staplerterminals im Betrieb
+
+Start with one forklift. Record the exact harness and terminal variant, then compare the open task before and after each interruption.
+
+- [Zündplus am Erstfahrzeug prüfen und den Transportauftrag nach dem Neustart abgleichen](https://www.aidcgo.com/de/resources/staplerterminal-zuendplus-kabelbaum-erstfahrzeug/)
+- [Nach dem Temperaturwechsel Anzeige, Funkverbindung und Scanquittung prüfen](https://www.aidcgo.com/de/resources/staplerterminal-tiefkuehllager-kondenswasser-funkabriss/)
