@@ -105,3 +105,10 @@ Start with one forklift. Record the exact harness and terminal variant, then com
 
 - [Zündplus am Erstfahrzeug prüfen und den Transportauftrag nach dem Neustart abgleichen](https://www.aidcgo.com/de/resources/staplerterminal-zuendplus-kabelbaum-erstfahrzeug/)
 - [Nach dem Temperaturwechsel Anzeige, Funkverbindung und Scanquittung prüfen](https://www.aidcgo.com/de/resources/staplerterminal-tiefkuehllager-kondenswasser-funkabriss/)
+
+## Français · Alimentation et reprise de mission sur chariot élévateur
+
+Sur le premier chariot, relevez l’état de la mission avant la coupure, puis comparez ce que montrent le terminal et le système de gestion de l’entrepôt.
+
+- [Vérifier le faisceau et le signal ACC, puis reprendre la mission sur le chariot de secours](https://www.aidcgo.com/fr/resources/terminal-embarque-chariot-elevateur-reprise-mission/)
+- [Au retour de la chambre froide, vérifier la file d’attente et la confirmation du serveur avant de rescanner](https://www.aidcgo.com/fr/resources/terminal-chambre-froide-scan-retour-quai/)
